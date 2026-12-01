@@ -9,6 +9,8 @@
 - [如何判断服务器是否超售？](docs/vps-overselling.md)
 - [Linux 新手必学的 20 个命令](docs/linux-commands.md)
 - [如何测试服务器的网络延迟？](docs/network-latency.md)
+- [买了服务器后，第一件事应该做什么？](docs/server-security.md)
+
 
 
 ## 🛠️ 免费工具

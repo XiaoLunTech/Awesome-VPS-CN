@@ -7,6 +7,8 @@
 
 - [如何判断一个 IP 的纯净度？](docs/ip-purity.md)
 - [如何判断服务器是否超售？](docs/vps-overselling.md)
+- [Linux 新手必学的 20 个命令](docs/linux-commands.md)
+
 
 ## 🛠️ 免费工具
 

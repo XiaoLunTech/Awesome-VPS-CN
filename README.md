@@ -10,6 +10,8 @@
 - [Linux 新手必学的 20 个命令](docs/linux-commands.md)
 - [如何测试服务器的网络延迟？](docs/network-latency.md)
 - [买了服务器后，第一件事应该做什么？](docs/server-security.md)
+- [如何选择适合自己的 VPS？](docs/vps-guide.md)
+
 
 
 
